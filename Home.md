@@ -1,4 +1,4 @@
-<img src="https://cloud.githubusercontent.com/assets/5020980/20863519/f2fc523c-b9d5-11e6-8531-50780d66c013.png" align="right" height="480" width="270" alt="Welcome screen"\>
+<img src="https://cloud.githubusercontent.com/assets/5020980/20863519/f2fc523c-b9d5-11e6-8531-50780d66c013.png" align="right" height="400" width="225" alt="Welcome screen"\>
 **Appmon** - программное обеспечение для удалённой блокировки приложений на Android-устройствах.  
 Программное обеспечение состоит из:  
 - Клиентского приложения, реализованного в виде accessibility-сервиса, работающего в скрытном режиме (после установки пропадает из меню, а получение и обновление информации происходит невидимо и независимо от пользователя).
